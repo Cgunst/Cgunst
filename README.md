@@ -5,7 +5,7 @@ Network and systems administration candidate based in Hartford, Wisconsin.
 ## Background
 
 - **A.A.S., IT – Network Specialist**, Waukesha County Technical College (WCTC), October 2026 · GPA 3.51
-- **WCTC credentials:** Network Enterprise Administrator (Technical Diploma); Storage and Virtualization Administrator, Enterprise Support Technician, IT-Security Manager, IT-Security Administrator, and Cisco CCNA (Certificates). *The Cisco CCNA certificate is a WCTC college credential covering CCNA coursework, not Cisco's vendor certification.*
+- **WCTC credentials:** Network Enterprise Administrator (Technical Diploma); Storage and Virtualization Administrator, Enterprise Support Technician, IT-Security Manager, IT-Security Administrator, and Cisco CCNA (Certificates).
 - **IT Intern, RD Technology** (managed services provider), Menomonee Falls, WI · June–September 2026: Chromebook fleet administration in Google Admin Console, low-voltage cabling at client sites, and job-site project point of contact.
 - **Volunteer IT & network manager** for a multi-tenant community center, since April 2025: installed 10+ UniFi access points, replaced the core switch, and designed a seven-network segmentation plan that is now being rolled out — see the [technology & AV project plan](https://github.com/Cgunst/tcc-projects) I wrote for its committee and donors.
 - **Hartford Union High School Technology Council** member (since November 2026): technical subject-matter input on the district's technology use policy.
