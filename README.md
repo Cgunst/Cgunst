@@ -11,9 +11,8 @@ Network and systems administration candidate based in Hartford, Wisconsin.
 - **Hartford Union High School Technology Council** member (since November 2026): technical subject-matter input on the district's technology use policy.
 - **Manager / IT Project Manager, family-owned custom embroidery and screen printing business** (12 employees), Hartford, WI · 2003–2023, still consulting: about 20 years of desktop support and 8+ years running the company's UniFi network.
 - **On-premise CRM/ERP for the family business** (in progress, my own initiative): Next.js, Prisma, PostgreSQL, built to capture 30 years of job history now on handwritten cards. Private repo.
-- **Proposed a $17K–$33K asset and inventory tracking system** (Snipe-IT + InvenTree) during my RD Technology internship; acknowledged, not budgeted.
 
-**Next certification:** CompTIA Security+ (in progress). On the roadmap after that: Cisco CCNA.
+**Next certification:** CompTIA Security+ (in progress). On the roadmap after that: CompTIA SECAI+ and ITIL 5 Foundations.
 
 **Looking for:** network administration, systems administration, and IT project roles, with a long-term aim of IT leadership.
 
