@@ -22,11 +22,11 @@ Network and systems administration candidate based in Hartford, Wisconsin.
 
 ## Homelab
 
-My practice environment is two Proxmox VE hosts behind an OPNsense firewall plus an off-site node, with Checkmk monitoring, a private certificate authority for internal TLS, a self-hosted secrets manager, and a Talos Kubernetes proof of concept managed through GitOps.
+My practice environment is two Proxmox VE hosts behind an OPNsense firewall plus an off-site node, with Checkmk monitoring, a private certificate authority for internal TLS, a self-hosted secrets manager, and a Talos Kubernetes proof of concept managed through GitOps. Service credentials now come from the secrets manager through per-service machine identities fetched at startup, and web services run behind a reverse proxy with a publicly trusted wildcard certificate on my own domain.
 
 - **[homelab](https://github.com/Cgunst/homelab)**: architecture, decision records, and runbooks.
 - **[ai-agent-ops](https://github.com/Cgunst/ai-agent-ops)**: how I run a self-hosted AI agent under written work orders, with human-only steps for risky changes.
 
-**Skills in practice:** Proxmox VE, LXC/VMs, Linux administration, OPNsense, UniFi, VLAN design, Pi-hole/Unbound DNS, Checkmk, internal PKI, Kubernetes (Talos), OpenTofu, Flux GitOps, secrets management (Infisical), backup restore drills, Windows Server/Active Directory (coursework), local LLM inference.
+**Skills in practice:** Proxmox VE, LXC/VMs, Linux administration, OPNsense, UniFi, VLAN design, Pi-hole/Unbound DNS, Checkmk, internal PKI, Caddy reverse proxy, ACME DNS-01 / Let's Encrypt, DNSSEC and CAA, SNMPv3, Tailscale access policies, per-service machine identities, Kubernetes (Talos), OpenTofu, Flux GitOps, secrets management (Infisical), backup restore drills, Windows Server/Active Directory (coursework), local LLM inference.
 
 **LinkedIn:** [linkedin.com/in/cody-gunst](https://www.linkedin.com/in/cody-gunst/)
