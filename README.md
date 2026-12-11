@@ -1,32 +1,45 @@
 # Cody Gunst
 
-Network and systems administration candidate based in Hartford, Wisconsin.
+**IT project management | Infrastructure, security, backup/DR and AI-agent governance**
 
-## Background
+Hartford, Wisconsin · [LinkedIn](https://www.linkedin.com/in/cody-gunst/)
 
-- **A.A.S., IT – Network Specialist**, Waukesha County Technical College (WCTC), October 2026 · GPA 3.51
-- **WCTC credentials:** Network Enterprise Administrator (Technical Diploma); Storage and Virtualization Administrator, Enterprise Support Technician, IT-Security Manager, IT-Security Administrator, and Cisco CCNA (Certificates).
-- **IT Intern, RD Technology** (managed services provider), Menomonee Falls, WI · June–September 2026: Chromebook fleet administration in Google Admin Console, low-voltage cabling at client sites, and job-site project point of contact.
-- **Volunteer IT & network manager** for a multi-tenant community center, since April 2025: installed 10+ UniFi access points, replaced the core switch, and designed a seven-network segmentation plan that is now being rolled out — see the [technology & AV project plan](https://github.com/Cgunst/tcc-projects) I wrote for its committee and donors.
-- **Hartford Union High School Technology Council** member (since November 2026): technical subject-matter input on the district's technology use policy.
-- **Manager / IT Project Manager, family-owned custom embroidery and screen printing business** (12 employees), Hartford, WI · 2003–2023, still consulting: about 20 years of desktop support and 8+ years running the company's UniFi network.
-- **On-premise CRM/ERP for the family business** (in progress, my own initiative): Next.js, Prisma, PostgreSQL, built to capture 30 years of job history now on handwritten cards. Private repo.
+I bring small-business operations and IT project experience to infrastructure work. I'm pursuing IT project management roles with a path to IT leadership.
 
-**Next certification:** CompTIA Security+ (in progress). On the roadmap after that: CompTIA SECAI+ and ITIL 5 Foundations.
+## Selected homelab results
 
-**Looking for:** network administration, systems administration, and IT project roles, with a long-term aim of IT leadership.
+- Established Proxmox Backup Server coverage for **17 guests across 2 standalone hosts** after monitoring found no scheduled backup artifacts. Test-restored one container and verified its configuration.
+- Validated a read-only API alternative to root SSH for health monitoring: **25 of 25 shared check statuses matched** in a shadow run. Scheduled verification and key removal remain separate gates.
+- Ran a two-layer review gate on AI-agent infrastructure changes (independent AI reviewer plus human approval) that caught 3 privilege-escalation paths before deployment.
+- Set **4 startup tiers** for dependent services and added a target-kernel driver check after maintenance exposed a missing Coral TPU module.
 
-## Projects
+## Experience
 
-- **[tcc-projects](https://github.com/Cgunst/tcc-projects)**: public project plan and funding page for a community center's technology & AV upgrades (priorities, estimates, and plain-language rationale for a non-technical committee), served live at [cgunst.github.io/tcc-projects](https://cgunst.github.io/tcc-projects/).
+- **Manager / IT Project Manager, Personalized Products (family-owned custom embroidery and screen printing), Hartford, WI.** Aug 2003 – Oct 2023; occasional consulting since. Helped run business operations and worked with vendors. Provided about 20 years of desktop support and 8+ years of UniFi network administration.
+- **IT Intern, RD Technology** · Menomonee Falls, WI · June–September 2026. Served as job-site project point of contact.
 
-## Homelab
+## Community
 
-My practice environment is two Proxmox VE hosts behind an OPNsense firewall plus an off-site node, with Checkmk monitoring, a private certificate authority for internal TLS, a self-hosted secrets manager, and a Talos Kubernetes proof of concept managed through GitOps. Service credentials now come from the secrets manager through per-service machine identities fetched at startup, and web services run behind a reverse proxy with a publicly trusted wildcard certificate on my own domain.
+- Member, Hartford Union High School Technology Council (technical subject-matter expert)
 
-- **[homelab](https://github.com/Cgunst/homelab)**: architecture, decision records, and runbooks.
-- **[ai-agent-ops](https://github.com/Cgunst/ai-agent-ops)**: how I run a self-hosted AI agent under written work orders, with human-only steps for risky changes.
+## Skills
 
-**Skills in practice:** Proxmox VE, LXC/VMs, Linux administration, OPNsense, UniFi, VLAN design, Pi-hole/Unbound DNS, Checkmk, internal PKI, Caddy reverse proxy, ACME DNS-01 / Let's Encrypt, DNSSEC and CAA, SNMPv3, Tailscale access policies, per-service machine identities, Kubernetes (Talos), OpenTofu, Flux GitOps, secrets management (Infisical), backup restore drills, Windows Server/Active Directory (coursework), local LLM inference.
+- **Infrastructure:** Linux, Proxmox VE, VMs and LXC, OPNsense, UniFi, DNS and DHCP
+- **Security and IAM:** least privilege, API roles, Infisical machine identities, TLS and PKI
+- **Backup and DR:** PBS, ZFS, backup coverage, restore testing and startup dependencies
+- **Monitoring:** Checkmk, health collectors, alert verification and shadow comparisons
+- **AI-agent operations and governance:** scoped tools, credential brokering and human approvals
+- **Project management and documentation:** work orders, change control, vendor coordination and runbooks
 
-**LinkedIn:** [linkedin.com/in/cody-gunst](https://www.linkedin.com/in/cody-gunst/)
+## Education and certifications
+
+- **A.A.S., IT–Network Specialist**, Waukesha County Technical College (WCTC) · Oct 2026 · GPA 3.51
+- **WCTC technical diploma:** Network Enterprise Administrator
+- **WCTC certificates:** Storage and Virtualization Administrator, Enterprise Support Technician, IT-Security Manager, IT-Security Administrator, and Cisco CCNA. The Cisco CCNA certificate is a WCTC college credential, not Cisco's vendor certification.
+- **In progress:** CompTIA Security+ · **Roadmap:** CompTIA SecAI+ and ITIL Foundation (Version 5)
+
+## Portfolio
+
+- [Homelab backup and disaster recovery](https://github.com/Cgunst/homelab/blob/main/docs/backup-and-dr.md)
+- [AI credential brokering](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/credential-brokering.md) · [Two-layer privilege review](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/privilege-boundary-review.md) · [Retiring root SSH](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/retiring-root-ssh.md)
+- [Autonomy tiers](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/autonomy-tiers.md) · [Work-order method](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/work-order-method.md)
