@@ -40,6 +40,6 @@ I bring small-business operations and IT project experience to infrastructure wo
 
 ## Portfolio
 
-- [Homelab backup and disaster recovery](https://github.com/Cgunst/homelab/blob/main/docs/backup-and-dr.md)
+- [Homelab backup and disaster recovery](https://github.com/Cgunst/homelab/blob/main/docs/backup-and-dr.md) · [Proxmox UPS monitoring and automated shutdown](https://github.com/Cgunst/homelab/blob/main/docs/proxmox-ups-monitoring-and-recovery.md)
 - [AI credential brokering](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/credential-brokering.md) · [Two-layer privilege review](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/privilege-boundary-review.md) · [Retiring root SSH](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/retiring-root-ssh.md)
 - [Autonomy tiers](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/autonomy-tiers.md) · [Work-order method](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/work-order-method.md)
