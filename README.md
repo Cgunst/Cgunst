@@ -8,7 +8,7 @@ I bring small-business operations and IT project experience to infrastructure wo
 
 ## Selected homelab results
 
-- Established Proxmox Backup Server coverage for **17 guests across 2 standalone hosts** after monitoring found no scheduled backup artifacts. Test-restored one container and verified its configuration.
+- Established Proxmox Backup Server coverage for **17 guests across 2 standalone hosts** ([initial coverage check](https://github.com/Cgunst/homelab/blob/main/docs/backup-and-dr.md)) after monitoring found no scheduled backup artifacts. Test-restored one container and verified its configuration; application-level restore drills are next.
 - Validated a read-only API alternative to root SSH for health monitoring: **25 of 25 shared check statuses matched** in a shadow run. Scheduled verification and key removal remain separate gates.
 - Ran a two-layer review gate on AI-agent infrastructure changes (independent AI reviewer plus human approval) that caught 3 privilege-escalation paths before deployment.
 - Set **4 startup tiers** for dependent services and added a target-kernel driver check after maintenance exposed a missing Coral TPU module.
