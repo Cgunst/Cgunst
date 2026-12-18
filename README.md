@@ -1,17 +1,18 @@
 # Cody Gunst
 
-**IT project management | Infrastructure, security, backup/DR and AI-agent governance**
+**Information technology (IT) project management | Infrastructure, recovery and artificial intelligence (AI) governance**
 
 Hartford, Wisconsin · [LinkedIn](https://www.linkedin.com/in/cody-gunst/)
 
 I bring small-business operations and IT project experience to infrastructure work. I'm pursuing IT project management roles with a path to IT leadership.
 
-## Selected homelab results
+## Selected projects
 
-- Established Proxmox Backup Server coverage for **17 guests across 2 standalone hosts** ([initial coverage check](https://github.com/Cgunst/homelab/blob/main/docs/backup-and-dr.md)) after monitoring found no scheduled backup artifacts. Test-restored one container and verified its configuration; application-level restore drills are next.
-- Validated a read-only API alternative to root SSH for health monitoring: **25 of 25 shared check statuses matched** in a shadow run. Scheduled verification and key removal remain separate gates.
-- Ran a two-layer review gate on AI-agent infrastructure changes (independent AI reviewer plus human approval) that caught 3 privilege-escalation paths before deployment.
-- Set **4 startup tiers** for dependent services and added a target-kernel driver check after maintenance exposed a missing Coral TPU module.
+- **Backup and disaster recovery.** The [initial coverage check](https://github.com/Cgunst/homelab/blob/main/docs/backup-and-dr.md) confirmed 17 guest backup groups across two standalone hosts. A test restore verified one container’s configuration, not application recovery.
+- **Kubernetes recovery.** I tested single-node outages and rebuilt one node. The [recovery case](https://github.com/Cgunst/homelab) distinguishes those tests from a full cluster restore.
+- **Monitoring changes.** A [parallel run](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/retiring-root-ssh.md) matched 25 of 25 shared check statuses. Scheduled validation and final cutover are unverified in that record.
+- **Change control.** I required independent review before deployment. The [review caught three privilege-escalation paths](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/privilege-boundary-review.md), and I checked the installed build before accepting the test results.
+- **Power-loss planning.** A timer simulation and shutdown dry run tested the control logic. The [outage checklist](https://github.com/Cgunst/homelab/blob/main/docs/proxmox-ups-monitoring-and-recovery.md) separates those results from physical recovery, which remains unverified in the case study.
 
 ## Experience
 
@@ -24,9 +25,9 @@ I bring small-business operations and IT project experience to infrastructure wo
 
 ## Skills
 
-- **Infrastructure:** Linux, Proxmox VE, VMs and LXC, OPNsense, UniFi, DNS and DHCP
-- **Security and IAM:** least privilege, API roles, Infisical machine identities, TLS and PKI
-- **Backup and DR:** PBS, ZFS, backup coverage, restore testing and startup dependencies
+- **Infrastructure:** Linux, Proxmox Virtual Environment, virtual machines, Linux containers, OPNsense, UniFi, name resolution and dynamic addressing
+- **Security and identity management:** least privilege, Infisical machine identities, certificate management and public key infrastructure
+- **Backup and disaster recovery:** Proxmox Backup Server, ZFS, backup coverage, restore testing and startup dependencies
 - **Monitoring:** Checkmk, health collectors, alert verification and shadow comparisons
 - **AI-agent operations and governance:** scoped tools, credential brokering and human approvals
 - **Project management and documentation:** work orders, change control, vendor coordination and runbooks
@@ -38,9 +39,9 @@ I bring small-business operations and IT project experience to infrastructure wo
 - **WCTC certificates:** Storage and Virtualization Administrator, Enterprise Support Technician, IT-Security Manager, IT-Security Administrator, and Cisco CCNA. The Cisco CCNA certificate is a WCTC college credential, not Cisco's vendor certification.
 - **In progress:** CompTIA Security+ · **Roadmap:** CompTIA SecAI+ and ITIL Foundation (Version 5)
 
-## Portfolio
+## Project guides
 
-- [Homelab backup and disaster recovery](https://github.com/Cgunst/homelab/blob/main/docs/backup-and-dr.md) · [Proxmox UPS monitoring and automated shutdown](https://github.com/Cgunst/homelab/blob/main/docs/proxmox-ups-monitoring-and-recovery.md)
-- [AI credential brokering](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/credential-brokering.md) · [Two-layer privilege review](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/privilege-boundary-review.md) · [Retiring root SSH](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/retiring-root-ssh.md)
-- [Autonomy tiers](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/autonomy-tiers.md) · [Work-order method](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/work-order-method.md)
-- [Read-only camera tools for Model Context Protocol](https://github.com/Cgunst/camera-readonly-mcp): inspect settings over ONVIF or certificate-pinned HTTPS without opening a media stream.
+- [Vulnerability management lab](https://github.com/Cgunst/vuln-management-lab): use a synthetic report to decide which findings warrant investigation before scheduling maintenance.
+
+- [Homelab](https://github.com/Cgunst/homelab): start with the recovery case, then review the design decisions and operating checks.
+- [AI agent operations](https://github.com/Cgunst/ai-agent-ops): see [credential brokering](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/credential-brokering.md), [autonomy tiers](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/autonomy-tiers.md) and the [work-order method](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/work-order-method.md).
