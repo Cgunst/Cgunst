@@ -6,6 +6,11 @@ Hartford, Wisconsin · [LinkedIn](https://www.linkedin.com/in/cody-gunst/)
 
 I bring small-business operations and IT project experience to infrastructure work. I'm pursuing IT project management roles with a path to IT leadership.
 
+## Recent work
+
+- **Change control:** [Running an AI agent through unattended work orders](https://github.com/Cgunst/ai-agent-ops/blob/e941d9436a8e/docs/unattended-work-orders.md), with a sample order and the decisions I kept for review.
+- **Systems administration:** [Repairing a nightly GitHub backup](https://github.com/Cgunst/homelab/blob/887a506f3cee/docs/nightly-backup.md) and [testing backup age limits, model routing and collector coverage](https://github.com/Cgunst/homelab/blob/887a506f3cee/docs/operations-evidence.md).
+
 ## Selected projects
 
 - **Backup and disaster recovery.** The [initial coverage check](https://github.com/Cgunst/homelab/blob/main/docs/backup-and-dr.md) confirmed 17 guest backup groups across two standalone hosts. A test restore verified one container’s configuration, not application recovery.
