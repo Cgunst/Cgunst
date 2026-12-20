@@ -41,7 +41,7 @@ I bring small-business operations and IT project experience to infrastructure wo
 
 - **A.A.S., IT–Network Specialist**, Waukesha County Technical College (WCTC) · Oct 2026 · GPA 3.51
 - **WCTC technical diploma:** Network Enterprise Administrator
-- **WCTC certificates:** Storage and Virtualization Administrator, Enterprise Support Technician, IT-Security Manager, IT-Security Administrator, and Cisco CCNA. The Cisco CCNA certificate is a WCTC college credential, not Cisco's vendor certification.
+- **WCTC certificates:** Storage and Virtualization Administrator, Enterprise Support Technician, IT-Security Manager, IT-Security Administrator, and Cisco CCNA.
 - **In progress:** CompTIA Security+ · **Roadmap:** CompTIA SecAI+ and ITIL Foundation (Version 5)
 
 ## Project guides
