@@ -42,6 +42,5 @@ I bring small-business operations and IT project experience to infrastructure wo
 ## Project guides
 
 - [Vulnerability management lab](https://github.com/Cgunst/vuln-management-lab): use a synthetic report to decide which findings warrant investigation before scheduling maintenance.
-
-- [Homelab](https://github.com/Cgunst/homelab): start with the recovery case, then review the design decisions and operating checks.
+- [Homelab](https://github.com/Cgunst/homelab): compare the [power-loss dry run](https://github.com/Cgunst/homelab/blob/main/docs/proxmox-ups-monitoring-and-recovery.md) with the [recovery test](https://github.com/Cgunst/homelab/blob/main/docs/backup-and-dr.md). What would you still need to see before relying on either?
 - [AI agent operations](https://github.com/Cgunst/ai-agent-ops): see [credential brokering](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/credential-brokering.md), [autonomy tiers](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/autonomy-tiers.md) and the [work-order method](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/work-order-method.md).
