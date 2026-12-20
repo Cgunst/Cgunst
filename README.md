@@ -8,8 +8,8 @@ I bring small-business operations and IT project experience to infrastructure wo
 
 ## Recent work
 
-- **Change control:** [Running an AI agent through unattended work orders](https://github.com/Cgunst/ai-agent-ops/blob/e941d9436a8e/docs/unattended-work-orders.md), with a sample order and the decisions I kept for review.
-- **Systems administration:** [Repairing a nightly GitHub backup](https://github.com/Cgunst/homelab/blob/887a506f3cee/docs/nightly-backup.md) and [testing backup age limits, model routing and collector coverage](https://github.com/Cgunst/homelab/blob/887a506f3cee/docs/operations-evidence.md).
+- **Change control:** [Running an AI agent through unattended work orders](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/unattended-work-orders.md), with a sample order and the decisions I kept for review.
+- **Systems administration:** [Repairing a nightly GitHub backup](https://github.com/Cgunst/homelab/blob/main/docs/nightly-backup.md) and [testing backup age limits, model routing and collector coverage](https://github.com/Cgunst/homelab/blob/main/docs/operations-evidence.md).
 
 ## Selected projects
 
