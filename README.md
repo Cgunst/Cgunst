@@ -8,14 +8,14 @@ I bring small-business operations and IT project experience to infrastructure wo
 
 ## Recent work
 
-- **Change control:** [Running an AI agent through unattended work orders](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/unattended-work-orders.md), with a sample order and the decisions I kept for review.
-- **Systems administration:** [Repairing a nightly GitHub backup](https://github.com/Cgunst/homelab/blob/main/docs/nightly-backup.md) and [testing backup age limits, model routing and collector coverage](https://github.com/Cgunst/homelab/blob/main/docs/operations-evidence.md).
+- **GitHub access:** [I replaced my administrator login for agent work](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/limiting-github-access.md). On December 28, 2026, the agent opened a test pull request. GitHub refused the merge.
+- **Backup verification:** After the [nightly backup repair](https://github.com/Cgunst/homelab/blob/main/docs/nightly-backup.md), the agent verified all six commit histories. Healthchecks recorded success in the same second the December 20 job finished.
 
 ## Selected projects
 
-- **Backup and disaster recovery.** The [initial coverage check](https://github.com/Cgunst/homelab/blob/main/docs/backup-and-dr.md) confirmed 17 guest backup groups across two standalone hosts. A test restore verified one container’s configuration, not application recovery.
-- **Kubernetes recovery.** I tested single-node outages and rebuilt one node. The [recovery case](https://github.com/Cgunst/homelab) distinguishes those tests from a full cluster restore.
-- **Monitoring changes.** A [parallel run](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/retiring-root-ssh.md) matched 25 of 25 shared check statuses. Scheduled validation and final cutover are unverified in that record.
+- **Backup and disaster recovery.** The [December 30 backup check](https://github.com/Cgunst/homelab/blob/main/docs/backup-and-dr.md) found recent backups for all 22 monitored guests. In a separate drill, a restored service answered a health check in isolation.
+- **Kubernetes recovery.** I spread the control plane across three hosts. The agent stopped one virtual machine at a time and rebuilt one member. The [recovery case](https://github.com/Cgunst/homelab/blob/main/docs/decisions.md#14-one-kubernetes-control-plane-across-three-hosts) separates those tests from physical host failure and a full cluster restore.
+- **Monitoring changes.** The collectors agreed on [25 of 25 shared results](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/retiring-root-ssh.md). I kept the original after a [broader comparison](https://github.com/Cgunst/homelab/blob/main/docs/operations-evidence.md#compare-restricted-and-privileged-collectors-fairly) showed what the replacement missed.
 - **Change control.** I required independent review before deployment. The [review caught three privilege-escalation paths](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/privilege-boundary-review.md), and I checked the installed build before accepting the test results.
 - **Power-loss planning.** A timer simulation and shutdown dry run tested the control logic. The [outage checklist](https://github.com/Cgunst/homelab/blob/main/docs/proxmox-ups-monitoring-and-recovery.md) separates those results from physical recovery, which remains unverified in the case study.
 
@@ -46,6 +46,7 @@ I bring small-business operations and IT project experience to infrastructure wo
 
 ## Project guides
 
-- [Vulnerability management lab](https://github.com/Cgunst/vuln-management-lab): use a synthetic report to decide which findings warrant investigation before scheduling maintenance.
+- [Vulnerability management lab](https://github.com/Cgunst/vuln-management-lab): see what the December 19 and 26 runs verified, then use a synthetic report to practice prioritizing findings.
+- [camera-readonly-mcp](https://github.com/Cgunst/camera-readonly-mcp): how a Model Context Protocol server limits requests to a fixed set of read-only operations.
 - [Homelab](https://github.com/Cgunst/homelab): compare the [power-loss dry run](https://github.com/Cgunst/homelab/blob/main/docs/proxmox-ups-monitoring-and-recovery.md) with the [recovery test](https://github.com/Cgunst/homelab/blob/main/docs/backup-and-dr.md). What would you still need to see before relying on either?
 - [AI agent operations](https://github.com/Cgunst/ai-agent-ops): see [credential brokering](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/credential-brokering.md), [autonomy tiers](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/autonomy-tiers.md) and the [work-order method](https://github.com/Cgunst/ai-agent-ops/blob/main/docs/work-order-method.md).
